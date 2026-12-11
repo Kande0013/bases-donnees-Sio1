@@ -1,0 +1,73 @@
+{
+  "Nom": "Pixel-Fox-2mcdl",
+  "Version": 1,
+  "Entites": [
+    {
+      "Id": "a8477e5e-e611-4207-a5e2-563aaf942cc0",
+      "Nom": "DEVELOPPEUR",
+      "X": 360,
+      "Y": 200,
+      "Attributs": [
+        {
+          "Nom": "numDev",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": true
+        },
+        {
+          "Nom": "pseudo",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": false
+        },
+        {
+          "Nom": "nomDev",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": false
+        },
+        {
+          "Nom": "dateArrivee",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": false
+        }
+      ]
+    },
+    {
+      "Id": "12277329-39fd-4900-924f-82478c1ef127",
+      "Nom": "EQUIPE",
+      "X": 840,
+      "Y": 200,
+      "Attributs": [
+        {
+          "Nom": "codeEquipe",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": true
+        },
+        {
+          "Nom": "nomEquipe",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": false
+        }
+      ]
+    }
+  ],
+  "Associations": [
+    {
+      "Pattes": [
+        {
+          "EntiteId": "a8477e5e-e611-4207-a5e2-563aaf942cc0",
+          "Cardinalite": "1,1",
+          "Role": ""
+        },
+        {
+          "EntiteId": "12277329-39fd-4900-924f-82478c1ef127",
+          "Cardinalite": "0,n",
+          "Role": ""
+        }
+      ],
+      "Id": "1bb1e402-81f1-4836-8c30-ae0e6388b920",
+      "Nom": "APPARTENIR",
+      "X": 620,
+      "Y": 200,
+      "Attributs": []
+    }
+  ]
+}
