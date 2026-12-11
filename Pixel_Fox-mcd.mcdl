@@ -1,0 +1,215 @@
+{
+  "Nom": "Les-entit\u00E9s-associationmcdl",
+  "Version": 1,
+  "Entites": [
+    {
+      "Id": "e1c854a9-77fb-44c8-bda2-f0f1f90efceb",
+      "Nom": "EQUIPE",
+      "X": 270,
+      "Y": 250,
+      "Attributs": [
+        {
+          "Nom": "codeEquipe",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": true
+        },
+        {
+          "Nom": "nomEquipe",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": false
+        }
+      ]
+    },
+    {
+      "Id": "9c34719d-ea4f-4647-838a-b0ed7edbb02a",
+      "Nom": "JEU",
+      "X": 830,
+      "Y": 250,
+      "Attributs": [
+        {
+          "Nom": "codeJeu",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": true
+        },
+        {
+          "Nom": "titre",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": false
+        }
+      ]
+    },
+    {
+      "Id": "36c73386-9579-47d1-9e7c-a6730fbbd6ba",
+      "Nom": "PARRAIN",
+      "X": 550,
+      "Y": 460,
+      "Attributs": [
+        {
+          "Nom": "numParrain",
+          "Type": "INT",
+          "EstIdentifiant": true
+        },
+        {
+          "Nom": "nomParrain",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": false
+        },
+        {
+          "Nom": "mailParrain",
+          "Type": "VARCHAR(100)",
+          "EstIdentifiant": false
+        }
+      ]
+    },
+    {
+      "Id": "b04ac16c-4547-4855-bc60-fa9372f16986",
+      "Nom": "SPECIALITE",
+      "X": 550,
+      "Y": 690,
+      "Attributs": [
+        {
+          "Nom": "codeSpecialite",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": true
+        },
+        {
+          "Nom": "libelleSpecialite",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": false
+        },
+        {
+          "Nom": "tarifHoraire",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": false
+        }
+      ]
+    }
+  ],
+  "Associations": [
+    {
+      "Pattes": [
+        {
+          "EntiteId": "e1c854a9-77fb-44c8-bda2-f0f1f90efceb",
+          "Cardinalite": "0,n",
+          "Role": ""
+        },
+        {
+          "EntiteId": "9c34719d-ea4f-4647-838a-b0ed7edbb02a",
+          "Cardinalite": "1,n",
+          "Role": ""
+        },
+        {
+          "EntiteId": "36c73386-9579-47d1-9e7c-a6730fbbd6ba",
+          "Cardinalite": "0,n",
+          "Role": ""
+        }
+      ],
+      "Id": "fd5a9464-88ea-4d6b-9df8-211c557d0b2e",
+      "Nom": "APPARTENIR",
+      "X": 550,
+      "Y": 120,
+      "Attributs": []
+    },
+    {
+      "Pattes": [
+        {
+          "EntiteId": "9c34719d-ea4f-4647-838a-b0ed7edbb02a",
+          "Cardinalite": "1,n",
+          "Role": ""
+        },
+        {
+          "EntiteId": "36c73386-9579-47d1-9e7c-a6730fbbd6ba",
+          "Cardinalite": "1,n",
+          "Role": ""
+        }
+      ],
+      "Id": "35c51a04-6283-4edd-974c-cb71c335b629",
+      "Nom": "CONTRIBUER",
+      "X": 690,
+      "Y": 350,
+      "Attributs": []
+    },
+    {
+      "Pattes": [
+        {
+          "EntiteId": "e1c854a9-77fb-44c8-bda2-f0f1f90efceb",
+          "Cardinalite": "0,n",
+          "Role": ""
+        },
+        {
+          "EntiteId": "36c73386-9579-47d1-9e7c-a6730fbbd6ba",
+          "Cardinalite": "1,1",
+          "Role": ""
+        }
+      ],
+      "Id": "275ee45f-5267-459e-b2e8-193558e94e9a",
+      "Nom": "APPARTENIR",
+      "X": 410,
+      "Y": 370,
+      "Attributs": []
+    },
+    {
+      "Pattes": [
+        {
+          "EntiteId": "36c73386-9579-47d1-9e7c-a6730fbbd6ba",
+          "Cardinalite": "1,1",
+          "Role": ""
+        },
+        {
+          "EntiteId": "b04ac16c-4547-4855-bc60-fa9372f16986",
+          "Cardinalite": "1,n",
+          "Role": ""
+        }
+      ],
+      "Id": "92b9c4ef-577c-49f2-815f-fdbe70ed38fd",
+      "Nom": "AVOIR",
+      "X": 550,
+      "Y": 580,
+      "Attributs": []
+    },
+    {
+      "Pattes": [
+        {
+          "EntiteId": "e1c854a9-77fb-44c8-bda2-f0f1f90efceb",
+          "Cardinalite": "1,1",
+          "Role": ""
+        },
+        {
+          "EntiteId": "36c73386-9579-47d1-9e7c-a6730fbbd6ba",
+          "Cardinalite": "0,1",
+          "Role": ""
+        }
+      ],
+      "Id": "6d6e4a1d-3844-48e2-a72b-031ba74db554",
+      "Nom": "DIRIGER",
+      "X": 330,
+      "Y": 540,
+      "Attributs": []
+    },
+    {
+      "Pattes": [
+        {
+          "EntiteId": "9c34719d-ea4f-4647-838a-b0ed7edbb02a",
+          "Cardinalite": "1,n",
+          "Role": ""
+        },
+        {
+          "EntiteId": "36c73386-9579-47d1-9e7c-a6730fbbd6ba",
+          "Cardinalite": "1,n",
+          "Role": ""
+        }
+      ],
+      "Id": "56e412ca-2a7d-4aa2-b546-23b42e961862",
+      "Nom": "_TRAVAILLER SUR",
+      "X": 810,
+      "Y": 470,
+      "Attributs": [
+        {
+          "Nom": "nbHeure",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": false
+        }
+      ]
+    }
+  ]
+}
