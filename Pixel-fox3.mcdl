@@ -1,0 +1,96 @@
+{
+  "Nom": "Pixel-fox3",
+  "Version": 1,
+  "Entites": [
+    {
+      "Id": "feaa1488-af8a-4fac-9065-8586a581fdc5",
+      "Nom": "EQUIPE",
+      "X": 420,
+      "Y": 200,
+      "Attributs": [
+        {
+          "Nom": "-codeEquipe",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": false
+        },
+        {
+          "Nom": "nomEquipe",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": false
+        }
+      ]
+    },
+    {
+      "Id": "f7c4b9fa-79ff-40d6-889c-410618bf2ecc",
+      "Nom": "JEU",
+      "X": 820,
+      "Y": 200,
+      "Attributs": [
+        {
+          "Nom": "codeJeu",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": true
+        },
+        {
+          "Nom": "titre",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": false
+        }
+      ]
+    },
+    {
+      "Id": "b869ea6f-50fc-4a6a-976b-55b482b73ad4",
+      "Nom": "DEVELOPPEUR",
+      "X": 620,
+      "Y": 370,
+      "Attributs": [
+        {
+          "Nom": "numDev",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": true
+        },
+        {
+          "Nom": "pseudo",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": false
+        },
+        {
+          "Nom": "nomDev",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": false
+        },
+        {
+          "Nom": "dateArrivee",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": false
+        }
+      ]
+    }
+  ],
+  "Associations": [
+    {
+      "Pattes": [
+        {
+          "EntiteId": "feaa1488-af8a-4fac-9065-8586a581fdc5",
+          "Cardinalite": "0,n",
+          "Role": ""
+        },
+        {
+          "EntiteId": "f7c4b9fa-79ff-40d6-889c-410618bf2ecc",
+          "Cardinalite": "1,n",
+          "Role": ""
+        },
+        {
+          "EntiteId": "b869ea6f-50fc-4a6a-976b-55b482b73ad4",
+          "Cardinalite": "0,n",
+          "Role": ""
+        }
+      ],
+      "Id": "d2f8d204-2659-42bf-adb8-272bedbb06a0",
+      "Nom": "APPARTENIR",
+      "X": 620,
+      "Y": 200,
+      "Attributs": []
+    }
+  ]
+}
